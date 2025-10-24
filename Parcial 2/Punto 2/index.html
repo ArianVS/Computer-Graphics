@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graficadora</title>
+    <style>
+        body { font-family: Arial, sans-serif; display:flex; flex-direction:column; align-items:center; gap:12px; padding:18px; }
+        #canvas { border:1px solid #444; touch-action: none; }
+        .controls { display:flex; gap:8px; align-items:center; }
+    </style>
+</head>
+<body>
+    <h1>Graficadora</h1>
+    <div class="controls">
+        <button id="clearBtn">Borrar</button>
+        <span id="info">Haz click en 2 puntos para generar una línea.</span>
+    </div>
+    <canvas id="canvas" width="800" height="500" aria-label="Área de dibujo"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>

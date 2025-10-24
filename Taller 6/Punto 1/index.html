@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de multiplicar</title>
+</head>
+<body>
+    <div style="display: flex; flex-direction: column; gap: 50px; width: 300px;">
+        <h1>Tabla de multiplicar</h1>
+        <label for="numero">Ingrese el número a multiplicar:</label>
+        <input type="number" id="numero" name="numero">
+        <label for="limite">Ingrese el límite de la tabla de multiplicar:</label>
+        <input type="number" id="limite" name="limite">
+        <button id="generar" onclick="generarTablas()">Generar tabla</button>
+    </div>
+
+    <div id="tablas" style="display: flex; flex-direction: column; width: 300px;"></div>
+    <script src="script.js"></script>
+</body>
+</html>

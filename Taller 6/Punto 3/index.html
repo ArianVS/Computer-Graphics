@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuenta de años bisiestos</title>
+</head>
+<body>
+    <div style="display: flex; flex-direction: column; gap: 50px; width: 300px;">
+        <h1>Cuenta de años bisiestos</h1>
+        <label for="anio">Ingrese el año inicial:</label>
+        <input type="number" id="anio" name="anio">
+        <label for="anioFinal">Ingrese el año final:</label>
+        <input type="number" id="anioFinal" name="anioFinal">
+        <button id="generar" onclick="contarAnosBisiestos()">Contar años bisiestos</button>
+    </div>
+
+    <div id="bisiestos" style="display: flex; flex-direction: column; width: 300px;"></div>
+    <script src="script.js"></script>
+</body>
+</html>

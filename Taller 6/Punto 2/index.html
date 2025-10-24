@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rectangulo con caracter</title>
+</head>
+<body>
+    <div style="display: flex; flex-direction: column; gap: 50px; width: 300px;">
+        <h1>Rectangulo con caracter</h1>
+        <label for="caracter">Ingrese el caracter:</label>
+        <input type="text" id="caracter" name="caracter">
+        <label for="filas">Ingrese el número de filas:</label>
+        <input type="number" id="filas" name="filas">
+        <label for="columnas">Ingrese el número de columnas:</label>
+        <input type="number" id="columnas" name="columnas">
+        <button id="generar" onclick="generarRectangulo()">Generar rectángulo</button>
+    </div>
+
+    <div id="rectangulo" style="display: flex; flex-direction: column; width: 300px;"></div>
+    <script src="script.js"></script>
+</body>
+</html>
